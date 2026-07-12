@@ -1,0 +1,107 @@
+.navbar {
+  background-color: #ffffff;
+  height: 80px;
+  width:100%;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Logo */
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #e53935;
+  cursor: pointer;
+}
+
+/* Center Section */
+.nav-center {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Search Bar */
+.search-bar {
+  width: 350px;
+  padding: 12px 18px;
+  border: 2px solid #e53935;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.search-bar:focus {
+  box-shadow: 0 0 8px rgba(229, 57, 53, 0.3);
+}
+
+/* Dropdown */
+.meal-filter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.meal-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e53935;
+}
+
+.meal-dropdown {
+  padding: 10px 14px;
+  border-style: none;
+  background: white;
+  font-size: 15px;
+  outline: none;
+  cursor: pointer;
+}
+
+
+/* Add Recipe Button */
+.add-btn {
+  background-color: #e53935;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background-color: #c62828;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .nav-center {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .search-bar {
+    width: 100%;
+  }
+
+  .meal-dropdown {
+    width: 100%;
+  }
+
+  .add-btn {
+    width: 100%;
+  }
+}

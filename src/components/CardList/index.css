@@ -1,0 +1,33 @@
+.recipes-list-container {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding: 30px;
+}
+
+.recipes-list {
+  list-style: none;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px;
+
+  max-width: 1500px;
+  margin: 0 auto;
+
+  padding: 0;
+}
+
+/* Large Tablet */
+@media screen and (max-width: 1200px) {
+  .recipes-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+  .recipes-list {
+    grid-template-columns: 1fr;
+  }
+}
